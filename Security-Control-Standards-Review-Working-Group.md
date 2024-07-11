@@ -8,7 +8,7 @@ Membership on the SCSRWG is open to TAMUS member information security officers, 
 
 ## Current Members
 
-**Nick McLarty** - Chair; Deputy CISO, Texas A&M University System\
+**[Nick McLarty](/mclarty)** - Chair; Deputy CISO, Texas A&M University System\
 **Johnathan Cooper** - CISO, Texas A&M University-San Antonio\
 **Andrew Fulton** - ISO, Texas A&M University System Offices\
 **Larry Moore** - CISO, Texas Division of Emergency Management\
